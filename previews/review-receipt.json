@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      7.1162943840026855,
+      15.843530654907227,
+      7.052378177642822
+    ],
+    "bounds_min": [
+      -6.93754243850708,
+      0.0,
+      -7.132015705108643
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 35.96821212768555,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.08937597274780273,
+      7.921765327453613,
+      -0.039818763732910156
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 59,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 35.96821212768555,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 209528,
+    "vertex_count": 106227,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 4040320,
+    "path": "\\\\?\\C:\\github\\eco-intent\\brachychiton-populneus\\dist\\brachychiton-populneus.10d",
+    "sha256": "71293d8caf19b30f870d16cd2a85cb0acfdaedd90f710c490889467d96c11d56"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 196869,
+      "camera_distance_applied": 35.96821212768555,
+      "camera_distance_requested": 35.96821212768555,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.08937597274780273,
+        7.921765327453613,
+        -0.039818763732910156
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "263deec736dff0725a81bbfbae98921cf560544d644b33065603dab7c80d40a4",
+      "width": 2048
+    },
+    {
+      "bytes": 207831,
+      "camera_distance_applied": 35.96821212768555,
+      "camera_distance_requested": 35.96821212768555,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.08937597274780273,
+        7.921765327453613,
+        -0.039818763732910156
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "3fef89982574c54d3c1490963a0be0db5f3cecff1f507128589dde188ad9adf4",
+      "width": 2048
+    },
+    {
+      "bytes": 216567,
+      "camera_distance_applied": 35.96821212768555,
+      "camera_distance_requested": 35.96821212768555,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.08937597274780273,
+        7.921765327453613,
+        -0.039818763732910156
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "cd0086c4e3fdc4af771200e32cc43fc77daa3fb32d4594067d5c2a014b38694b",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-26",
+  "slug": "brachychiton-populneus",
+  "inspected_by_generator": false
+}
