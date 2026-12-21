@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/brachychiton-populneus-pbr.10d"
   gtop_q42: "dist/brachychiton-populneus-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:abdd0dd499fce49f94cb14be8b5461b7cd95ad3bb37adcb0f5cb2b56957a8dc7"
+  pre_upgrade_sha256: "abdd0dd499fce49f94cb14be8b5461b7cd95ad3bb37adcb0f5cb2b56957a8dc7"
