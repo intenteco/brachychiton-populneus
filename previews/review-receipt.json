@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 4040320,
-    "path": "\\\\?\\C:\\github\\eco-intent\\brachychiton-populneus\\dist\\brachychiton-populneus.10d",
+    "path": "\\/?/<workspace>/eco-intent\\brachychiton-populneus/dist\\brachychiton-populneus.10d",
     "sha256": "71293d8caf19b30f870d16cd2a85cb0acfdaedd90f710c490889467d96c11d56"
   },
   "textures": {
