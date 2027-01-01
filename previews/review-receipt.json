@@ -2,26 +2,26 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      7.1162943840026855,
-      15.843530654907227,
-      7.052378177642822
+      7.096887111663818,
+      15.842434883117676,
+      7.029866695404053
     ],
     "bounds_min": [
-      -6.93754243850708,
-      0.0,
-      -7.132015705108643
+      -6.933757781982422,
+      0.0041524432599544525,
+      -7.164097309112549
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 35.96821212768555,
+    "camera_distance": 35.953094482421875,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      0.08937597274780273,
-      7.921765327453613,
-      -0.039818763732910156
+      0.08156466484069824,
+      7.923293590545654,
+      -0.06711530685424805
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 59,
+    "holo_segment_count": 57,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 35.96821212768555,
+    "requested_camera_distance": 35.953094482421875,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 209528,
-    "vertex_count": 106227,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 8976,
+    "vertex_count": 5951,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 4040320,
-    "path": "\\/?/<workspace>/eco-intent\\brachychiton-populneus/dist\\brachychiton-populneus.10d",
-    "sha256": "71293d8caf19b30f870d16cd2a85cb0acfdaedd90f710c490889467d96c11d56"
+    "bytes": 1446208,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\brachychiton-populneus\\subd\\export\\brachychiton-populneus-pbr.10d",
+    "sha256": "8e62a46ef54cc7cb2b6838046c10204fefca1d571f35b6774e6886ee1981ece9"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 196869,
-      "camera_distance_applied": 35.96821212768555,
-      "camera_distance_requested": 35.96821212768555,
+      "bytes": 4823350,
+      "camera_distance_applied": 35.953094482421875,
+      "camera_distance_requested": 35.953094482421875,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        0.08937597274780273,
-        7.921765327453613,
-        -0.039818763732910156
+        0.08156466484069824,
+        7.923293590545654,
+        -0.06711530685424805
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "263deec736dff0725a81bbfbae98921cf560544d644b33065603dab7c80d40a4",
+      "sha256": "5ba57efe96c1392e161d8b825825ad9450dafdc5861a27e2dce0d20c86f0392a",
       "width": 2048
     },
     {
-      "bytes": 207831,
-      "camera_distance_applied": 35.96821212768555,
-      "camera_distance_requested": 35.96821212768555,
+      "bytes": 4822817,
+      "camera_distance_applied": 35.953094482421875,
+      "camera_distance_requested": 35.953094482421875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.08937597274780273,
-        7.921765327453613,
-        -0.039818763732910156
+        0.08156466484069824,
+        7.923293590545654,
+        -0.06711530685424805
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "3fef89982574c54d3c1490963a0be0db5f3cecff1f507128589dde188ad9adf4",
+      "sha256": "d8c57f67f9035c14bcf47422adff5eeb24f8e75f1ad50433b1265c13554ec06f",
       "width": 2048
     },
     {
-      "bytes": 216567,
-      "camera_distance_applied": 35.96821212768555,
-      "camera_distance_requested": 35.96821212768555,
+      "bytes": 4828431,
+      "camera_distance_applied": 35.953094482421875,
+      "camera_distance_requested": 35.953094482421875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        0.08937597274780273,
-        7.921765327453613,
-        -0.039818763732910156
+        0.08156466484069824,
+        7.923293590545654,
+        -0.06711530685424805
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "cd0086c4e3fdc4af771200e32cc43fc77daa3fb32d4594067d5c2a014b38694b",
+      "sha256": "2807b5bbc6e96d44b78bbddb1c710bf77db49c822b802500cc8e366d774de0ba",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-26",
-  "slug": "brachychiton-populneus",
-  "inspected_by_generator": false
+  ]
 }
