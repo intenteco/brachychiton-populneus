@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1449920,
-    "path": "\\\\?\\C:\\github\\eco-intent\\brachychiton-populneus\\dist\\brachychiton-populneus-pbr.10d",
+    "path": "brachychiton-populneus/dist/brachychiton-populneus-pbr.10d",
     "sha256": "1c31ca687c91dae17c4291049ec2a6b3928a33e98f4cd7e20f51abac25a3945d"
   },
   "textures": {
     "asset_key": "outputs/brachychiton-populneus-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\brachychiton-populneus\\dist\\brachychiton-populneus.hmc",
+    "hmc_path": "brachychiton-populneus/dist/brachychiton-populneus.hmc",
     "hmc_sha256": "1ea910193dc1c7ff9ac707c9434d02962a424f9f8e7b41f8c7f2b655ced8129b",
     "requested": 0,
     "resident": 0
